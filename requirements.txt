@@ -1,9 +1,9 @@
-opencv-python-headless==4.9.0.80
-pillow==10.1.0
-pydantic==2.5.0
-python-multipart==0.0.6
-numpy==1.26.4
-pydantic-settings==2.1.0
+opencv-python-headless
+pillow
+pydantic
+python-multipart
+numpy
+pydantic-settings
 scipy
 requests
 pandas
